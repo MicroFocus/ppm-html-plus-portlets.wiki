@@ -5,7 +5,7 @@ Most of the base code used to build these examples can be found on [ObservableHQ
 
 [Collapsible Tree](https://github.com/MicroFocus/ppm-html-plus-portlets/tree/master/src/collapsible%20tree)
 
-![Collapsible Tree](../blob/master/src/collapsible%20tree/CollapsibleTree.PNG)
+![Collapsible Tree](../blob/master/src/collapsible%20tree/CollapsibleTree.PNG?raw=true)
 
 
 
