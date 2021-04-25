@@ -16,9 +16,9 @@
 ![Zoomable Sunburst](../blob/master/src/zoomable%20sunburst/zoomablesunburst.PNG?raw=true)
 
 
-[Embedding a Youtube Video](../tree/master/src/video)
+[Embedding Video](../tree/master/src/video)
 
-![Embedding a Youtube Video](../blob/master/src/video/video.PNG?raw=true)
+![Embedding Video](../blob/master/src/video/video.PNG?raw=true)
 
 
 [Word Cloud](../tree/master/src/wordcloud)
