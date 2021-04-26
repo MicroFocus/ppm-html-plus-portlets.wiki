@@ -9,5 +9,6 @@
   - [Getting data from multiple datasources](ExtraDatasources)
   - [Working with third-party JS libraries](ThirdParty)
     - [D3.js](D3)
+  - [Calling PPM REST APIs from the portlet](REST_API)
   - [Tips & Tricks Recap](GotchasRecap)
 - [Questions?](Questions)
