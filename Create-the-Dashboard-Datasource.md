@@ -33,4 +33,4 @@ After the query is run, click the "Create Dashboard Datasource" button on the ri
 
 In the popup, make sure that "Enable Datasource" is checked, enter the name ```PPM_USER_INFO_DS``` for the datasource name, and click on the "_Create Datasource from SQL_" button.
 
-Our datasource is now created. You can go check it in the the workbench if you want to add some [filters](Filters), or just move ahead with creating the [HTML+ Portlet Definition](PortletDefinition).
+Our datasource is now created. You can go check it in the the workbench if you want to add some [filters](Filters), or just move ahead with creating the [HTML+ Portlet Definition](Create-the-Portlet-Definition).
