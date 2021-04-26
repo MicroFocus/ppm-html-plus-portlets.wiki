@@ -2,7 +2,7 @@
 - [Gallery](Gallery)
 - [Tutorial](Tutorial)
   - [Prerequisites](Prerequisites)
-  - [Creating the Datasource](DatasourceCreation)
+  - [Creating the Datasource](Create-the-Dashboard-Datasource)
   - [Creating Portlet Definition](PortletDefinition)
   - [Getting data from the Datasource](Datasource)
   - [Passing filters to the Datasource](Filters)
