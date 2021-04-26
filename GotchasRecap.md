@@ -1,10 +1,10 @@
 ## Gotchas
 
-1. Watch out for main datasources that return no records - If you have an empty main data source, the js and html in your html+ portlet will not be entered (executed/rendered).  
+1. **_Watch out for main datasources that return no records_** - If you have an empty main data source, the js and html in your html+ portlet will not be entered (executed/rendered).  
 If you expect the main data source to be empty and you need to render something. 
 A "good practice"  is to create a dummy DS that returns "1" and always use it as the main datasource, then use an extra data source in your code.
 
-2. Development mode vs. Production mode - PPM starts by default in Production mode. 
+2. **_Development mode vs. Production mode_** - PPM starts by default in Production mode. 
 When the server is in PRODUCTION mode, HTML+ portlet definitions are in read-only, so you can only import portlet definitions using kMigratorImport.sh, not edit portlet definition. 
 If you develop HTML + Portlets you will need to do it in a development instance. 
 Please see the following instructions: [https://admhelp.microfocus.com/ppm/en/latest/Help/Content/SA/InstallAdmin/enable-development-mode.htm](Enabling Development mode)
