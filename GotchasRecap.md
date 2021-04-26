@@ -1,4 +1,4 @@
-## Gotchas
+Something doesn't work? You don't want to read the whole Tutorial? You're in the right place, the solution might be listed below!
 
 1. **_Watch out for main datasources that return no records_** - If you have an empty main data source, the js and html in your html+ portlet will not be entered (executed/rendered).  
 If you expect the main data source to be empty and you need to render something. 
