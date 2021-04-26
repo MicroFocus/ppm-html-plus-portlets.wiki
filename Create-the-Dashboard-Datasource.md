@@ -2,7 +2,9 @@
 
 If you've never created a Dashboard Datasource before, then it's just a way to retrieve data from the PPM Database. You can write a SQL Query that the Datasource will execute, and the query results will be returned. You can also add datasource "[filters](Filters)" which are extra pieces of SQL that will be added to the SQL Query "WHERE" clause when values for this filter are passed to the datasource.
 
-Just keep in mind that a Dashboard Datasource can only read data from the PPM Database - it is impossible to modify data in the PPM Database using a Dashboard Datasource.
+You can also get data from the PPM Reporting database if you have one configured. This can improve performance of your datasource as well as avoid any performance impact on the PPM end users as this will not get data from the PPM Production Database. 
+
+Keep in mind that a Dashboard Datasource can only read data from the PPM Database - it is impossible to modify data in the PPM Database using a Dashboard Datasource.
 
 ## A quick word about PPM Dashboard Datasources & HTML+ Portlets
 
@@ -19,4 +21,20 @@ And if you need to retrieve data from the database but don't want your code to b
 
 ## Creating the Dashboard Datasource
 
-In order to create your Dashboard 
+Even if the main "Dashboard Datasource" configuration is done from the PPM workbench, you can easily create a Dashboard Datasource from the initial SQL Query in the Admin Console SQL Runner. However, this has some limitations:
+- It has to be a working SQL Query, so you cannot use any token
+- It will not create any Filter
+- Some column or column names might be incorrectly identified
+As a result, creating the dashboard datasource from the SQL Runner will save you some time but you will have to go to the workbench anyway to verify that everything was created correctly and add any tokens or filter.
+
+Let's create a simple datasource that returns PPM users info (user ID, username, full name and email address). Go to the SQL Runner in the admin console and run the following SQL Query:
+
+```SELECT USER_ID, USERNAME, FULL_NAME, EMAIL_ADDRESS FROM KNTA_USERS```
+
+You can ignore the warning message if more than 1000 records are returned, this is a limitation of the SQL Runner and the created Datasource won't have this limitation.
+
+After the query is run, click the "Create Dashboard Datasource" button on the right of the SQL area:
+
+![Click "Create Dashbaord Datasource"](images/create_dashboard_datasource_sql_runner.png)
+
+In the popup, make sure that "Enable Datasource" is checked, enter the name ```PPM_USER_INFO_DS``` for the datasource name, and click on the "_Create Datasource from SQL_" button.
