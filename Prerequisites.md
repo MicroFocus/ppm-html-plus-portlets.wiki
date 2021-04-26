@@ -6,3 +6,4 @@
 
 ![Make sure the feature circled in red is turned on](images/feature_toggle_html_plus.png)
  
+Once you made sure that all the prerequisites are met, we can move on and create our [Dashboard Datasource](Datasource).
