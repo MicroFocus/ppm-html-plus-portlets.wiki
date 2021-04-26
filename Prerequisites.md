@@ -6,4 +6,7 @@
 
 ![Make sure the feature circled in red is turned on](images/feature_toggle_html_plus.png)
  
+> Keep in mind that these are the prerequisites for **_creating_** new HTML+ portlets and _**editing**_ existing portlet definitions - you will still be able to import existing HTML+ portlet definitions and use HTML+ portlets on the dashboard if the PPM server runs in Production mode and the HTML+ Portlet feature Toggle is disabled.
+
+
 Once you made sure that all the prerequisites are met, we can move on and create our [Dashboard Datasource](DatasourceCreation).
