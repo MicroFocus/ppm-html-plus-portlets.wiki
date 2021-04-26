@@ -21,12 +21,6 @@ And if you need to retrieve data from the database but don't want your code to b
 
 ## Creating the Dashboard Datasource
 
-Even if the main "Dashboard Datasource" configuration is done from the PPM workbench, you can easily create a Dashboard Datasource from the initial SQL Query in the Admin Console SQL Runner. However, this has some limitations:
-- It has to be a working SQL Query, so you cannot use any token
-- It will not create any Filter
-- Some column or column names might be incorrectly identified
-As a result, creating the dashboard datasource from the SQL Runner will save you some time but you will have to go to the workbench anyway to verify that everything was created correctly and add any tokens or filter.
-
 Let's create a simple datasource that returns PPM users info (user ID, username, full name and email address). Go to the SQL Runner in the admin console and run the following SQL Query:
 
 ```SELECT USER_ID, USERNAME, FULL_NAME, EMAIL_ADDRESS FROM KNTA_USERS```
@@ -38,3 +32,5 @@ After the query is run, click the "Create Dashboard Datasource" button on the ri
 ![Click "Create Dashbaord Datasource"](images/create_dashboard_datasource_sql_runner.png)
 
 In the popup, make sure that "Enable Datasource" is checked, enter the name ```PPM_USER_INFO_DS``` for the datasource name, and click on the "_Create Datasource from SQL_" button.
+
+Our datasource is now created. You can go check it in the the workbench if you want to add some [filter](Filters), or just move ahead with creating the [HTML+ Portlet Definition](PortletDefinition).
