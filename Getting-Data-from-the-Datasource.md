@@ -89,4 +89,4 @@ whereas the "easy to use" indexed data will look like that:
 ...
 ```
 
-Converting the raw data into indexed data this way will have a tiny performance impact, but will make your code much easier to read and maintain, as well as much more robust to datasource modifications.
+Converting the raw data into indexed data this way will have a tiny performance impact, but will make your code much easier to read and maintain, as well as much more robust to datasource modifications _- provided that column names don't change_.
