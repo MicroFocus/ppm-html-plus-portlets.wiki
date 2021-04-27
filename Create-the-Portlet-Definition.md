@@ -17,7 +17,7 @@ Click "Next" to move on to the main page where we'll write some simple HTML/CSS/
 Write this code in the HTML box:
 ```html
 <div class='html-plus-header'>List of PPM Users:</div>
-<div class='ppm-users-list'></div>
+<div id='ppm-users-list'></div>
 ```
 
 Write this code in the CSS box:
