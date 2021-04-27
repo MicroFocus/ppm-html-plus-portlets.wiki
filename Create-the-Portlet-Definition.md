@@ -36,4 +36,6 @@ Then click on "Next" and then "Finish", and you can now add your portlet to your
 
 ![My first HTML+ portlet](images/first_portlet_console.png)
 
+> You can notice a drop-down list below the Portlet title that lets you switch between HTML+ view and List view. The list view will simply list all of the data returned by the main datasource and let you export it to Excel. If you do not want to remove this option from all HTML+ portlets, you can turn it off with a Feature Toggle in the Administration Console: "_Hide the drop-down-list to switch to List view on HTML+ portlets_"
+
 Let's now look at how to [get the data returned by our datasource](Getting-Data-from-the-Datasource) and display it in the HTML+ portlet. 
