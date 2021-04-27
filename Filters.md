@@ -60,3 +60,8 @@ And by setting any color in the newly created portlet preference, you can change
 
 ![List of users with header in different color](images/portlet_header_color_changed.png)
 
+Note that the `filters` object can be leveraged to request data from the datasource again, but with different filters values. This is done asynchronously from the Javascript code, and won't cause the portlet contents to reload. 
+
+To demonstrate this capability, let's add a text field to our portlet where users can enter a different filter value, as well as a button that will fetch data from the datasource with the new filter and refresh the contents of the table when clicked.
+
+TODO
