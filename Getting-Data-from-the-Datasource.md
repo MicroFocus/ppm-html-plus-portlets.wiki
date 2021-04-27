@@ -133,4 +133,7 @@ The result is an HTML table listing all the data. You'll notice that PPM "defaul
 
 ![Listing PPM Users in a table](images/first_portlet_table.png)
 
+
+
+
 Now let's move on to manipulate datasources [filters](filters) in the Javascript code.
