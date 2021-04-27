@@ -141,4 +141,4 @@ The result is an HTML table listing all the data. You'll notice that PPM "defaul
 
 
 
-Now let's move on to manipulate datasources [filters](filters) in the Javascript code.
+Now let's move on to manipulate datasources [filters](Filters) in the Javascript code.
