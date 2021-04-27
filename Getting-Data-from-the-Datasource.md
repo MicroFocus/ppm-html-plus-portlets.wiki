@@ -67,18 +67,6 @@ The "raw" data will be like that:
         "Pete Johnson",
         "ppm@ppmdemo.com"
     ],
-    [
-        30155,
-        "ppmsuper",
-        "PPM - Super User",
-        "ppm@ppmdemo.com"
-    ],
-        [
-        30157,
-        "r_functional_manager",
-        "Richard Lee",
-        "ppm@ppmdemo.com"
-    ],
 ...
 ```
 
@@ -96,18 +84,6 @@ whereas the "easy to use" indexed data will look like that:
         "USER_ID": 30154,
         "USERNAME": "pjohnson",
         "FULL_NAME": "Pete Johnson",
-        "EMAIL_ADDRESS": "ppm@ppmdemo.com"
-    },
-    {
-        "USER_ID": 30155,
-        "USERNAME": "ppmsuper",
-        "FULL_NAME": "PPM - Super User",
-        "EMAIL_ADDRESS": "ppm@ppmdemo.com"
-    },
-    {
-        "USER_ID": 30157,
-        "USERNAME": "r_functional_manager",
-        "FULL_NAME": "Richard Lee",
         "EMAIL_ADDRESS": "ppm@ppmdemo.com"
     },
 ...
