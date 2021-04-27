@@ -9,3 +9,9 @@ When the server is in PRODUCTION mode, HTML+ portlet definitions are in read-onl
 If you develop HTML + Portlets you will need to do it in a development instance. 
 Please see the following instructions: [Enabling Development mode](https://admhelp.microfocus.com/ppm/en/latest/Help/Content/SA/InstallAdmin/enable-development-mode.htm)
 or you can directly pass the setting to PPM as a JVM Option with this parameter in server.conf: com.kintana.core.server.JVM_OPTIONS=-Dserver.mode=DEVELOPMENT
+
+3. **_Picking the right Portlet Categories_** - Besides organizing portlets and making them easier to find, Portlet Categories serve an important function:
+    - If you want your portlet to be available on the Project Overview, you must include the "**Project Overview**" category.
+    - If you want your portlet to be available on the Team Dashboard, you must include the "**Team Overview**" category.
+    - If you want your portlet to be available on the Portfolio Dashboard, you must include the "**Portfolio Overview**" category.
+    - If you want your portlet to be available on the Request Dashboard, you must include the "**Request Overview**" category.
