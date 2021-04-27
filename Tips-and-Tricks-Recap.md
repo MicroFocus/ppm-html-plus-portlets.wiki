@@ -15,3 +15,5 @@ or you can directly pass the setting to PPM as a JVM Option with this parameter 
     - If you want your portlet to be available on the Team Dashboard, you must include the "**Team Overview**" category.
     - If you want your portlet to be available on the Portfolio Dashboard, you must include the "**Portfolio Overview**" category.
     - If you want your portlet to be available on the Request Dashboard, you must include the "**Request Overview**" category.
+
+4. **_Don't code directly against the raw `data`_** - Working directly on the `data` variable returned by the datasource in Javascript code is often impractical. It is much more convenient to always turn the data from this raw format into a property:value format using this built-in utility method: `let propertyIndexedData = DF.HtmlPlusUtils.utils.indexDataByColumnKey(data, metadata.columnsInfo);`
