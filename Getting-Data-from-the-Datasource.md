@@ -90,3 +90,47 @@ whereas the "easy to use" indexed data will look like that:
 ```
 
 Converting the raw data into indexed data this way will have a tiny performance impact, but will make your code much easier to read and maintain, as well as much more robust to datasource modifications _- provided that column names don't change_.
+
+Now that we know how to access the data from the datasource, let's put it to good use and display all the data returned by our datasource in an HTML table.
+
+Replace the Javascript code with the one below:
+
+```javascript
+// Replacing raw data by property-indexed data
+data = DF.HtmlPlusUtils.utils.indexDataByColumnKey(data, metadata.columnsInfo);
+
+// Creating table and headers
+container.querySelector('#ppm-users-list').innerHTML = '<table id="ppm-users-table"><tr><th>User ID</th><th>User ID</th><th>User ID</th><th>User ID</th></tr></table>';
+
+// Inserting data rows in table.
+data.forEach(function(row) {
+  let rowTr = document.createElement('tr');
+  
+  let userId = document.createElement('td');
+  userId.appendChild(document.createTextNode(row.USER_ID));
+  rowTr.appendChild(userId);
+
+  let username = document.createElement('td');
+  username.appendChild(document.createTextNode(row.USERNAME));
+  rowTr.appendChild(username);
+
+  let fullName = document.createElement('td');
+  fullName.appendChild(document.createTextNode(row.FULL_NAME));
+  rowTr.appendChild(fullName);
+
+  let email= document.createElement('td');
+  email.appendChild(document.createTextNode(row.EMAIL_ADDRESS));
+  rowTr.appendChild(email);
+ 
+  container.querySelector('#ppm-users-table').appendChild(rowTr);
+});
+
+```
+
+> You'll notice that we retrieve the `<div>` element where the table HTML will be inserted using `container.querySelector('#ppm-users-list')` instead of the more traditional `document.getElementById('ppm-users-list')` . This is done so that our code keeps working even when the same Portlet definition is added multiple times to the same Dashboard page. The `container` variable refers to the "root" div of each portlet and is thus unique to each portlet instance, whereas we will end up with multiple divs with the same `id` value on the page if we include the same portlet multiple times. 
+
+The result is an HTML table listing all the data. You'll notice that PPM "default" CSS will apply to the code rendered in the portlet, so we strongly advise you to define some classes with proper CSS defined in order to make sure that the contents of your portlets don't change in case of future PPM styling updates.
+
+![Listing PPM Users in a table](images/first_portlet_table.png)
+
+Now let's move on to manipulate datasources [filters](filters) in the Javascript code.
