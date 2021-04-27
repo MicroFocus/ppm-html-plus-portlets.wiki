@@ -12,3 +12,28 @@ Enter a name for your portlet, some optional categories to make it easier to fin
 > - If you want your portlet to be available on the Portfolio Dashboard, you must include the "**Portfolio Overview**" category.
 > - If you want your portlet to be available on the Request Dashboard, you must include the "**Request Overview**" category.
 
+Click "Next" to move on to the main page where we'll write some simple HTML/CSS/Javascript.
+
+Write this code in the HTML box:
+```html
+<div class='html-plus-header'>List of PPM Users:</div>
+<div class='ppm-users-list'></div>
+```
+
+Write this code in the CSS box:
+```css
+.html-plus-header {
+  color: red;
+}
+``` 
+
+Write this code in the Javascript box:
+```javascript
+console.log("It's working!");
+``` 
+
+Then click on "Next" and then "Finish", and you can now add your portlet to your dashboard. Check the web browser console to ensure that the Javascript gets executed.
+
+![My first HTML+ portlet](images/first_portlet_console.png)
+
+Let's now look at how to [get the data returned by our datasource](Getting-Data-from-the-Datasource.md) and display it in the HTML+ portlet. 
