@@ -36,4 +36,4 @@ Then click on "Next" and then "Finish", and you can now add your portlet to your
 
 ![My first HTML+ portlet](images/first_portlet_console.png)
 
-Let's now look at how to [get the data returned by our datasource](Getting-Data-from-the-Datasource.md) and display it in the HTML+ portlet. 
+Let's now look at how to [get the data returned by our datasource](Getting-Data-from-the-Datasource) and display it in the HTML+ portlet. 
