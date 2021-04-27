@@ -100,7 +100,12 @@ Replace the Javascript code with the one below:
 data = DF.HtmlPlusUtils.utils.indexDataByColumnKey(data, metadata.columnsInfo);
 
 // Creating table and headers
-container.querySelector('#ppm-users-list').innerHTML = '<table id="ppm-users-table"><tr><th>User ID</th><th>User ID</th><th>User ID</th><th>User ID</th></tr></table>';
+container.querySelector('#ppm-users-list').innerHTML = '<table id="ppm-users-table"><tr>'
++'<th>User ID</th>'
++'<th>User ID</th>'
++'<th>User ID</th>'
++'<th>User ID</th>'
++'</tr></table>';
 
 // Inserting data rows in table.
 data.forEach(function(row) {
