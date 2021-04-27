@@ -4,7 +4,7 @@
   - [Prerequisites](Prerequisites)
   - [Creating the Datasource](Create-the-Dashboard-Datasource)
   - [Creating Portlet Definition](Create-the-Portlet-Definition)
-  - [Getting data from the Datasource](Datasource)
+  - [Getting data from the Datasource](Getting-Data-from-the-Datasource)
   - [Passing filters to the Datasource](Filters)
   - [Getting data from multiple datasources](ExtraDatasources)
   - [Working with third-party JS libraries](ThirdParty)
