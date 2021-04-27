@@ -17,3 +17,5 @@ or you can directly pass the setting to PPM as a JVM Option with this parameter 
     - If you want your portlet to be available on the Request Dashboard, you must include the "**Request Overview**" category.
 
 4. **_Don't code directly against the raw `data`_** - Working directly on the `data` variable returned by the datasource in Javascript code is often impractical. It is much more convenient to always turn the data from this raw format into a property:value format using this built-in utility method: `let propertyIndexedData = DF.HtmlPlusUtils.utils.indexDataByColumnKey(data, metadata.columnsInfo);`
+
+5. **_Keep in mind that a portlet definition can be included more that once in a Dashboard page_** - Be very careful about using element IDs in your HTML section and retrieving them from your javascript with `document.getElementById('...')`. If the portlet is added multiple times, the IDs won't be unique, and your code may not return the right element. You should instead use: `container.querySelector('#...')`, as `container` specifically refers to the root div of the instance of the portlet where this code runs.  
