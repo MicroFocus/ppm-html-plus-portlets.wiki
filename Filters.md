@@ -151,3 +151,6 @@ There are a few important things to note in this code:
   - `data`: the raw data returned by the datasource
   - `columnsInfo`: information on the columns of the returned data, similar to what is available in metadata.columnsInfo. Just like in this code example, you can use this to turn the raw data into column-indexed properties data.
 - We haven't declared a method name in the "onclick" attribute of the HTML `<button>`, because the javascript code is runinng in its own scope and we do not want to declare a global javascript function - it would cause issues if the same HTML+ portlet definition is added more than once to a Dashboard Page. When working on an HTML+ portlet, it's a good practice to always have a test page with 2 or more instances of the portlet to make sure that everything works fine.
+
+
+Now that we're familiar with how to get data from the Portlet definition main datasource, let's spice things up a bit and [get data from multiple datasources](Get-Data-from-Multiple-Datasources) in our portlet. 
