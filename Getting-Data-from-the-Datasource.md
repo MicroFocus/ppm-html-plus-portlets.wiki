@@ -99,7 +99,6 @@ Replace the Javascript code with the one below:
 // Replacing raw data by property-indexed data
 data = DF.HtmlPlusUtils.utils.indexDataByColumnKey(data, metadata.columnsInfo);
 
-
 let refreshTableContent = function(userInfoData) {
   
   // Creating table and headers
