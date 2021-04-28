@@ -6,7 +6,7 @@
   - [Creating Portlet Definition](Create-the-Portlet-Definition)
   - [Getting data from the Datasource](Getting-Data-from-the-Datasource)
   - [Passing filters to the Datasource](Filters)
-  - [Getting data from multiple datasources](ExtraDatasources)
+  - [Getting data from multiple datasources](Get-Data-from-Multiple-Datasources.md)
   - [Working with third-party JS libraries](ThirdParty)
     - [D3.js](D3)
   - [Calling PPM REST APIs from the portlet](REST_API)
