@@ -99,36 +99,42 @@ Replace the Javascript code with the one below:
 // Replacing raw data by property-indexed data
 data = DF.HtmlPlusUtils.utils.indexDataByColumnKey(data, metadata.columnsInfo);
 
-// Creating table and headers
-container.querySelector('#ppm-users-list').innerHTML = '<table id="ppm-users-table"><tr>'
-+'<th>User ID</th>'
-+'<th>User ID</th>'
-+'<th>User ID</th>'
-+'<th>User ID</th>'
-+'</tr></table>';
 
-// Inserting data rows in table.
-data.forEach(function(row) {
-  let rowTr = document.createElement('tr');
+let refreshTableContent = function(userInfoData) {
   
-  let userId = document.createElement('td');
-  userId.appendChild(document.createTextNode(row.USER_ID));
-  rowTr.appendChild(userId);
+  // Creating table and headers
+  container.querySelector('#ppm-users-list').innerHTML = '<table id="ppm-users-table"><tr>'
+  +'<th>User ID</th>'
+  +'<th>User ID</th>'
+  +'<th>User ID</th>'
+  +'<th>User ID</th>'
+  +'</tr></table>';
+  
+  userInfoData.forEach(function(row) {
+    let rowTr = document.createElement('tr');
 
-  let username = document.createElement('td');
-  username.appendChild(document.createTextNode(row.USERNAME));
-  rowTr.appendChild(username);
+    let userId = document.createElement('td');
+    userId.appendChild(document.createTextNode(row.USER_ID));
+    rowTr.appendChild(userId);
 
-  let fullName = document.createElement('td');
-  fullName.appendChild(document.createTextNode(row.FULL_NAME));
-  rowTr.appendChild(fullName);
+    let username = document.createElement('td');
+    username.appendChild(document.createTextNode(row.USERNAME));
+    rowTr.appendChild(username);
 
-  let email= document.createElement('td');
-  email.appendChild(document.createTextNode(row.EMAIL_ADDRESS));
-  rowTr.appendChild(email);
- 
-  container.querySelector('#ppm-users-table').appendChild(rowTr);
-});
+    let fullName = document.createElement('td');
+    fullName.appendChild(document.createTextNode(row.FULL_NAME));
+    rowTr.appendChild(fullName);
+
+    let email= document.createElement('td');
+    email.appendChild(document.createTextNode(row.EMAIL_ADDRESS));
+    rowTr.appendChild(email);
+
+    container.querySelector('#ppm-users-table').appendChild(rowTr);
+  });
+}
+
+// Fill table with user info.
+refreshTableContent(data);
 
 ```
 
