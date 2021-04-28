@@ -17,7 +17,7 @@ Moreover, if the selected Datasource doesn't return any row, **the code of your 
 ![HTML+ Portlet when the main datasource doesn't return any record](images/no_results_found_portlet.png)
 
 In order to avoid this problem, you can create a "dummy" Datasource that will always return at least one row (such as ```SELECT 1 FROM DUAL```) and select it for every HTML+ portlet that doesn't need to retrieve data from the database.
-And if you need to retrieve data from the database but don't want your code to be ignored when no records are returned, select the dummy datasource as you main datasource and retrieve your "real" data using an [additional datasource](ExtraDatasources).
+And if you need to retrieve data from the database but don't want your code to be ignored when no records are returned, select the dummy datasource as you main datasource and retrieve your "real" data using an [additional datasource](Getting-data-from-multiple-Datasources).
 
 ## Creating the Dashboard Datasource
 
