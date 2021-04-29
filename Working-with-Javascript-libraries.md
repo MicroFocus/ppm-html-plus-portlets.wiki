@@ -27,3 +27,5 @@ Regarding usage of third party javascript libraries, you may be tempted to lever
 > You might be tempted to use jQuery in your javascript code by directly accessing the jQuery variable - however, this will only work if your HTML+ portlet is displayed on the "normal" PPM Dashboard: the jQuery variable is not available on the new Dashboards (Portfolio, Request, Team, etc.) and your code will fail unless you explicitely include the jQuery library js file in the HTML code.
 
 Also, keep in mind that there's always a risk of having some of your third party or custom Javascript libraries conflict with PPM Built-in libraries in future versions, or with JS libraries from other HTML+ portlets. 
+
+The next step of this tutorial is maybe the most important one: [How to debug your Javascript code?](Debugging-your-Javascript-code)
