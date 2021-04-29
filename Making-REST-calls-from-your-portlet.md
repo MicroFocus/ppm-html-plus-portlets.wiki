@@ -40,7 +40,7 @@ container.querySelector('#cancel-task-button').onclick = function() {
 ```
 
 There's a few things to note when making REST calls to PPM in your HTML+ portlet:
-- Javascript loves JSon, but PPM REST APIs will return XML by default whenever they support XML. You'll need set content-type of responses to JSon, either by setting the header `'Accept': 'application/json'` or by adding the URL parameter `alt=application/json`.
+- Javascript loves JSon, but PPM REST APIs will return XML by default whenever they support XML. You'll need to explicitely set the response content type to JSon, either by setting the header `'Accept': 'application/json'` or by adding the URL parameter `alt=application/json`.
 -  All REST calls to PPM from the HTML+ portlet code will be done with the session of the browser, so while authenticated as the user currently logged into PPM. You don't need to pass any authentication credential, and you should NOT try to make REST calls while authenticated as a different PPM user. This may change the whole browser session to that of the new user, and moreover it will not be secure since the other credentials will be available in clear in your code.
 
 That concludes our tutorial on PPM HTML+ portlets. Any [questions?](Questions)
