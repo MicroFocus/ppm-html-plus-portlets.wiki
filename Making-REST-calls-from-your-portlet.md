@@ -18,7 +18,7 @@ Javascript Code:
 container.querySelector('#cancel-task-button').onclick = function() {
   let taskId = container.querySelector('#cancel-task-id').value;
   
-  // Get call to get task name
+  // GET call to get task name
   fetch('/itg/rest2/pm/tasks/'+taskId+'?alt=application/json')
   .then(function(response) {
     let taskName = response.json().name;
