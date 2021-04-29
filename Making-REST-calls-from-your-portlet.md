@@ -6,7 +6,8 @@ This portlet won't need any datasource, so feel free to create a dummy datasourc
 
 HTML code:
 ```html
-Enter a valid Task ID: <input id="cancel-task-id" type="text"/> <button type="button" id="cancel-task-button">Click to cancel the task</button>
+Enter a valid Task ID: <input id="cancel-task-id" type="text"/>
+<button type="button" id="cancel-task-button">Click to cancel the task</button>
 ```
 
 For the sake of code clarity, in our example code below we will use the `fetch()` method that doesn't work in IE11. Feel free to use different ways of making your REST calls if you want to support old browsers.
