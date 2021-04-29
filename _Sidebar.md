@@ -7,7 +7,7 @@
   - [Getting data from the Datasource](Getting-Data-from-the-Datasource)
   - [Passing filters to the Datasource](Filters)
   - [Getting data from multiple datasources](Getting-data-from-multiple-Datasources)
-  - [Working with third-party JS libraries](Working-with-third-party-Javascript-libraries)
+  - [Working with JS libraries](Working-with-Javascript-libraries)
     - [D3.js](D3)
   - [Calling PPM REST APIs from the portlet](REST_API)
 - [Tips & Tricks Recap](Tips-and-Tricks-Recap)
