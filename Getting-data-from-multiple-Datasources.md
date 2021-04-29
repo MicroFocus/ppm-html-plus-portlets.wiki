@@ -109,4 +109,4 @@ Now, you'll get a message when clicking one user in the list:
 
 ![Click user, get message](images/clicked_user_sp_popup.png)
 
-Pfew, that's quite a large piece of Javascript we're having here! We might want to better organize our code and move some of that logic to some distinct javascript library file. Let's look how to do it in [our next step](Working-with-third-party-Javascript-libraries).
+Pfew, that's quite a large piece of Javascript we're having here! We might want to better organize our code and move some of that logic to some distinct javascript library file. Let's look how to do it in [our next step](Working-with-Javascript-libraries).
