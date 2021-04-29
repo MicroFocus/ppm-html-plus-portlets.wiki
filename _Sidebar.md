@@ -8,7 +8,6 @@
   - [Passing filters to the Datasource](Filters)
   - [Getting data from multiple datasources](Getting-data-from-multiple-Datasources)
   - [Working with JS libraries](Working-with-Javascript-libraries)
-    - [D3.js](D3)
   - [Calling PPM REST APIs from the portlet](REST_API)
 - [Tips & Tricks Recap](Tips-and-Tricks-Recap)
 - [Questions?](Questions)
