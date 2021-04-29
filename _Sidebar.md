@@ -9,6 +9,6 @@
   - [Getting data from multiple datasources](Getting-data-from-multiple-Datasources)
   - [Working with JS libraries](Working-with-Javascript-libraries)
   - [Debugging your Javascript code](Debugging-your-Javascript-code)
-  - [Calling PPM REST APIs from the portlet](REST_API)
+  - [Calling PPM REST APIs from the portlet](Making-REST-calls-from-your-portlet)
 - [Tips & Tricks Recap](Tips-and-Tricks-Recap)
 - [Questions?](Questions)
