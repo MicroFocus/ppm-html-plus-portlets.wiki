@@ -14,7 +14,9 @@ Please see the following instructions: [Enabling Development mode](https://admhe
 com.kintana.core.server.JVM_OPTIONS=-Dserver.mode=DEVELOPMENT
 
 **Linux/Unix:**
-kStart.sh is used start PPM, run the script: kStart.sh -development -<server_name> in the <PPM_Home>/bin directory. 
+kStart.sh is used start PPM, run the script: 
+
+kStart.sh -development -<server_name> in the <PPM_Home>/bin directory. 
 
 3. **_Picking the right Portlet Categories_** - Besides organizing portlets and making them easier to find, Portlet Categories serve an important function:
     - If you want your portlet to be available on the Project Overview, you must include the "**Project Overview**" category.
