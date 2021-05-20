@@ -9,7 +9,7 @@ When the server is in PRODUCTION mode, HTML+ portlet definitions are in read-onl
 If you develop HTML + Portlets you will need to do it in a development instance. 
 Please see the following instructions: [Enabling Development mode](https://admhelp.microfocus.com/ppm/en/latest/Help/Content/SA/InstallAdmin/enable-development-mode.htm)
 
-**Windows:  **JVM Option with this parameter in server.conf: 
+**Windows :** JVM Option with this parameter in server.conf: 
 
 com.kintana.core.server.JVM_OPTIONS=-Dserver.mode=DEVELOPMENT
 
