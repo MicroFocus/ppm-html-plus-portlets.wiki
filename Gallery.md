@@ -1,5 +1,6 @@
 # PPM HTML+ Portlets Gallery
 
+<a href="../tree/master/src/Normalized%20Table">Normalized Table</a>
 <img src="../blob/master/src/Normalized%20Table/normalizedTable.PNG?raw=true">
 
 
