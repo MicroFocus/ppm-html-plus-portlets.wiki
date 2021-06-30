@@ -1,6 +1,8 @@
 # PPM HTML+ Portlets Gallery
-[Normalized Table] (../tree/master/src/Normalized%20Table)
-![Normalized Table](../blob/master/src/Normalized%20Table/normalizedTable.PNG?raw=true
+
+<img src="/blob/master/src/Normalized%20Table/normalizedTable.PNG?raw=true">
+
+
 
 [Collapsible Tree](../tree/master/src/collapsible%20tree)
 
