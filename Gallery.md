@@ -1,6 +1,6 @@
 # PPM HTML+ Portlets Gallery
 
-<img src="/blob/master/src/Normalized%20Table/normalizedTable.PNG?raw=true">
+<img src="../blob/master/src/Normalized%20Table/normalizedTable.PNG?raw=true">
 
 
 
